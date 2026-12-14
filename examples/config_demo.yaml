@@ -1,0 +1,11 @@
+start: '2017-01-01'
+end: '2023-01-01'
+data_dir: ../data_demo
+benchmark: SPY
+instruments:
+  AAA:
+    sector: Synthetic
+  BBB:
+    sector: Synthetic
+  SPY:
+    sector: Synthetic benchmark

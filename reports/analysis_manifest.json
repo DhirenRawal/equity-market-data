@@ -1,0 +1,6 @@
+{
+  "run_id": "20261213T164929_6e86c512",
+  "source": "yahoo_finance",
+  "input_features_sha256": "96c2e6b5ea9390f08d5eee437a2366c9d1611498ce67612fd736d868f14b5a71",
+  "analysis_scope": "Full-sample descriptive statistics; costs excluded from the daily equal-weight basket."
+}

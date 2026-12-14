@@ -1,0 +1,47 @@
+# Fixed sample end; exclusive. Use a later end date for a new research snapshot.
+start: "2010-01-01"
+end: "2026-12-12"
+calendar: XNYS
+benchmark: SPY
+data_dir: data
+annualization: 252
+risk_free_annual: 0.0   # Explicit zero-rate convention; not a historical cash strategy.
+volatility_window: 21
+extreme_return: 0.40
+stale_sessions: 5
+max_missing_fraction: 0.01
+max_missing_run: 5
+download_attempts: 3
+download_timeout: 20
+instruments:
+  AAPL: {sector: Technology}
+  MSFT: {sector: Technology}
+  NVDA: {sector: Technology}
+  GOOGL: {sector: Communication Services}
+  META: {sector: Communication Services, start: "2012-05-18"}
+  AMZN: {sector: Consumer Discretionary}
+  JPM: {sector: Financials}
+  BAC: {sector: Financials}
+  GS: {sector: Financials}
+  XOM: {sector: Energy}
+  CVX: {sector: Energy}
+  JNJ: {sector: Health Care}
+  MRK: {sector: Health Care}
+  UNH: {sector: Health Care}
+  PG: {sector: Consumer Staples}
+  KO: {sector: Consumer Staples}
+  PEP: {sector: Consumer Staples}
+  WMT: {sector: Consumer Staples}
+  COST: {sector: Consumer Staples}
+  HD: {sector: Consumer Discretionary}
+  CAT: {sector: Industrials}
+  HON: {sector: Industrials}
+  UPS: {sector: Industrials}
+  NEE: {sector: Utilities}
+  DUK: {sector: Utilities}
+  AMT: {sector: Real Estate}
+  PLD: {sector: Real Estate}
+  LIN: {sector: Materials}
+  DIS: {sector: Communication Services}
+  ABBV: {sector: Health Care, start: "2013-01-02"}
+  SPY: {sector: Benchmark}

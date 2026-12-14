@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-13T23:09:04.079265+00:00",
+  "runtime": "3.12.16",
+  "fresh_environment_install": "passed",
+  "pip_check": "passed",
+  "pytest": {
+    "passed": 43,
+    "failed": 0
+  },
+  "ruff_check": "passed",
+  "notebook": {
+    "executed_code_cells": 7,
+    "embedded_figures": 6,
+    "error_outputs": 0,
+    "execution_method": "IPython in-process; all Python cells executed sequentially"
+  },
+  "empirical_snapshot": "20261213T164929_6e86c512",
+  "source": "yahoo_finance",
+  "artifact_hashes_verified": 7
+}
